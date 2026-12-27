@@ -74,7 +74,7 @@ async def memory_prompt(request):
 
 def build_graph():
     return create_deep_agent(
-    model="gpt-5-mini",
+    model="gpt-6-luna",
     tools=[cgnc_tool,finance_law_tool,CGI_tool,plan_comptable_tool,search,ras_tool,*excel_tools],
     middleware=[check_input, check_output, memory_prompt],
     checkpointer=MemorySaver(),

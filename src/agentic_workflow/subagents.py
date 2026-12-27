@@ -23,7 +23,7 @@ subagents = [
             "Never invent tax rates or exemptions."
         ),
         "tools": [CGI_tool, finance_law_tool,search],
-        "model": "gpt-5-mini",
+        "model": "gpt-6-luna",
     },
     {
         "name": "income_tax_specialist",
@@ -38,7 +38,7 @@ subagents = [
             "Return conclusions with legal citations."
         ),
         "tools": [CGI_tool, finance_law_tool,search],
-        "model": "gpt-5-mini",
+        "model": "gpt-6-luna",
     },
     {
         "name": "accounting_specialist",
@@ -52,7 +52,7 @@ subagents = [
             "Explain debit and credit entries."
         ),
         "tools": [cgnc_tool, plan_comptable_tool, search],
-        "model": "gpt-5-mini",
+        "model": "gpt-6-luna",
     },
     {
         "name": "legal_verifier",
@@ -67,6 +67,6 @@ subagents = [
             "claims and missing evidence."
         ),
         "tools": [CGI_tool, finance_law_tool, ras_tool, search],
-        "model": "gpt-5-mini",
+        "model": "gpt-6-luna",
     },
 ]
