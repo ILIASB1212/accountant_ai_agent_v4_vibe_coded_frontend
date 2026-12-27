@@ -5,7 +5,7 @@ const fixture = "http://127.0.0.1:8101"
 test("loopback-IP signup and login work while mismatched origins remain blocked", async ({
   page,
 }) => {
-  await page.goto("http://127.0.0.1:3100/")
+  await page.goto("http://127.0.0.1:3100/workspace")
   await page
     .getByRole("button", { name: "Créer un compte", exact: true })
     .click()
@@ -37,7 +37,7 @@ test("loopback-IP signup and login work while mismatched origins remain blocked"
 })
 
 async function login(page: Page) {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page
     .getByLabel("Adresse e-mail professionnelle")
     .fill("salma@example.com")
@@ -52,7 +52,7 @@ test("authentication validation, failure, recovery, HttpOnly cookies and logout"
   page,
   context,
 }) => {
-  await page.goto("/")
+  await page.goto("/workspace")
   await expect(
     page.getByRole("heading", { name: "Retrouvez votre espace." })
   ).toBeVisible()
@@ -92,7 +92,7 @@ test("signup and password recovery use supported endpoints", async ({
   page,
   request,
 }) => {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page
     .getByRole("button", { name: "Créer un compte", exact: true })
     .click()

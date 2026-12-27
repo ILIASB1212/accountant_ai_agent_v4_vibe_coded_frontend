@@ -63,7 +63,11 @@ EXPERIMENT_PREFIX = "RAGAS-LangGraph-Run"
 client = Client()
 
 # ── RAGAS metrics: one shared judge LLM/embeddings, scored independently ──
-evaluator_llm = LangchainLLMWrapper(ChatOpenAI(model="gpt-4o-mini", temperature=0))
+evaluator_llm = LangchainLLMWrapper(
+    ChatOpenAI(model="gpt-6-luna"),
+    bypass_temperature=True,
+    bypass_n=True,
+)
 evaluator_embeddings = LangchainEmbeddingsWrapper(OpenAIEmbeddings())
 
 METRICS = {

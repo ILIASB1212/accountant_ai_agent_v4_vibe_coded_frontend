@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test"
 import AxeBuilder from "@axe-core/playwright"
 
 async function login(page: Page) {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page
     .getByLabel("Adresse e-mail professionnelle")
     .fill("salma@example.com")
@@ -22,7 +22,7 @@ test.beforeEach(async ({ request }) => {
 test("login, workspace, and client dialog pass automated WCAG AA checks", async ({
   page,
 }) => {
-  await page.goto("/")
+  await page.goto("/workspace")
   await expect(
     page.getByRole("heading", { name: "Retrouvez votre espace." })
   ).toBeVisible()

@@ -253,14 +253,16 @@ export function CabinetSetup({
   profile,
   reload,
   logout,
+  initialJoin = false,
 }: {
   profile: Profile
   reload: () => Promise<void>
   logout: () => void
+  initialJoin?: boolean
 }) {
   const { t } = useLanguage()
 
-  const [join, setJoin] = useState(false)
+  const [join, setJoin] = useState(initialJoin)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState("")
   const lock = useRef(false)

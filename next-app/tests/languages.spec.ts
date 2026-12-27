@@ -3,7 +3,7 @@ import AxeBuilder from "@axe-core/playwright"
 
 const fixture = "http://127.0.0.1:8101"
 async function login(page: Page) {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page
     .getByLabel("Adresse e-mail professionnelle")
     .fill("salma@example.com")
@@ -20,7 +20,7 @@ test.beforeEach(async ({ request }) => {
 test("language selector translates authentication, errors and recovery flows", async ({
   page,
 }) => {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page.getByRole("combobox", { name: "Langue" }).selectOption("en")
   await expect(
     page.getByRole("heading", { name: "Welcome back." })
@@ -122,7 +122,7 @@ test("language preference survives reload and is rendered by the server", async 
   page,
   context,
 }) => {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page.getByRole("combobox", { name: "Langue" }).selectOption("ar")
   await page.reload()
   await expect(page.locator("html")).toHaveAttribute("lang", "ar")

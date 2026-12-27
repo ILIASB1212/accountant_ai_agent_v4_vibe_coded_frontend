@@ -1,0 +1,177 @@
+[
+  {
+    "case_id": 1,
+    "user_input": "Quand une entreprise marocaine qui télédéclare sa TVA trimestrielle doit-elle déposer sa déclaration du deuxième trimestre 2026 et régler la taxe correspondante ?",
+    "expected_output": "Elle doit déclarer le chiffre d’affaires d’avril à juin et verser la TVA correspondante au plus tard le 31 juillet 2026. Pour la télédéclaration, l’échéance tombe à la fin du premier mois du trimestre suivant [citation:1]."
+  },
+  {
+    "case_id": 2,
+    "user_input": "Un fournisseur nous doit 12 000 DH et nous lui devons 18 000 DH. En l’absence de dérogation, le CGNC permet-il de ne montrer que 6 000 DH au passif ?",
+    "expected_output": "Non. Le principe de clarté impose de présenter séparément la créance de 12 000 DH à l’actif et la dette de 18 000 DH au passif, sans compensation [citation:2]."
+  },
+  {
+    "case_id": 3,
+    "user_input": "Selon la revue consacrée à la loi de finances marocaine de 2024, quel taux de TVA un courtier applique-t-il à ses services rendus à une compagnie d’assurances en janvier 2024 puis en janvier 2025 ?",
+    "expected_output": "Le taux passe de 12 % au 1er janvier 2024 à 10 % au 1er janvier 2025. Ces prestations ne donnent pas droit à déduction [citation:3]."
+  },
+  {
+    "case_id": 4,
+    "user_input": "Avec le seul barème annuel du projet de loi de finances marocain pour 2025, quel serait l’IR brut sur un revenu imposable de 75 000 DH, avant réductions ?",
+    "expected_output": "Les premiers 40 000 DH sont exonérés. Les 20 000 DH suivants donnent 2 000 DH à 10 %, puis les 15 000 DH restants donnent 3 000 DH à 20 %. L’IR brut serait donc de 5 000 DH [citation:4]."
+  },
+  {
+    "case_id": 5,
+    "user_input": "Le rapport économique et financier du PLF 2026 confirme-t-il que le Maroc a récolté 70 millions de quintaux de céréales en 2026 ?",
+    "expected_output": "Non. Le rapport retient cette production comme hypothèse pour 2026, avec des conditions climatiques moyennes. Il projette sur cette base une croissance agricole de 7,9 % [citation:5]."
+  },
+  {
+    "case_id": 6,
+    "user_input": "Dans le plan comptable marocain, faut-il utiliser le même sous-compte de TVA récupérable pour une machine immobilisée et des fournitures comptabilisées en charges ?",
+    "expected_output": "Non. Le compte 34551 correspond à la TVA récupérable sur les immobilisations et le 34552 à celle sur les charges [citation:6]."
+  },
+  {
+    "case_id": 7,
+    "user_input": "Le service comptable veut appliquer à un bail à Casablanca les 18 % du chapitre RAS-LOYER de RAS.pdf. Ce document suffit-il pour valider ce taux au Maroc ?",
+    "expected_output": "Non. Ce chapitre décrit le régime mauritanien. Ses 18 % regroupent 10 % d’impôt sur les revenus fonciers et 8 % de contribution foncière sur les propriétés bâties. Ce passage ne justifie pas ce taux au Maroc [citation:7]."
+  },
+  {
+    "case_id": 8,
+    "user_input": "Selon le CGI marocain de 2026, une personne qui a séjourné exactement 183 jours au Maroc sur 365 y a-t-elle forcément son domicile fiscal ?",
+    "expected_output": "Non. Le critère de durée exige plus de 183 jours, consécutifs ou non, sur toute période de 365 jours. Le foyer permanent ou le centre des intérêts économiques au Maroc peut suffire indépendamment de cette durée [citation:8]."
+  },
+  {
+    "case_id": 9,
+    "user_input": "J’ai 100 unités à 20 DH et je reçois 50 unités à 26 DH. Selon le coût moyen pondéré après chaque entrée du CGNC, à combien valoriser la sortie suivante de 60 unités ?",
+    "expected_output": "Le stock vaut 3 300 DH pour 150 unités, soit 22 DH par unité. La sortie vaut donc 1 320 DH et les 90 unités restantes valent 1 980 DH [citation:9]."
+  },
+  {
+    "case_id": 10,
+    "user_input": "Dans la revue de la LF 2024, de combien les crédits de paiement prévus pour l’investissement du budget général augmentent-ils par rapport à 2023, hors crédits supplémentaires ouverts par décret en 2023 ?",
+    "expected_output": "Ils passent de 106,03 à 118,11 milliards de dirhams, soit 12,08 milliards de plus. La revue indique une hausse de 11,39 % [citation:10]."
+  },
+  {
+    "case_id": 11,
+    "user_input": "Dans le PLF marocain pour 2025, un cimentier local vend 8 tonnes et utilise 2 tonnes en interne comme matières intermédiaires. Quel montant de taxe spéciale le projet prévoit-il pour ces quantités ?",
+    "expected_output": "Les deux quantités entrent dans la base, soit 10 000 kg. Au tarif proposé de 0,15 DH par kilogramme, la taxe serait de 1 500 DH [citation:11]."
+  },
+  {
+    "case_id": 12,
+    "user_input": "Selon le rapport économique et financier du PLF 2026, quelles sont les deux premières régions marocaines par part du PIB en 2023 et quel poids représentent-elles ensemble ?",
+    "expected_output": "Casablanca-Settat arrive en tête avec 32,4 %, suivie de Rabat-Salé-Kénitra avec 15,8 %. Elles représentent ensemble 48,2 % du PIB [citation:12]."
+  },
+  {
+    "case_id": 13,
+    "user_input": "Quels comptes du plan comptable marocain distinguent un ordinateur acquis et immobilisé, ses amortissements cumulés et la location d’un ordinateur ?",
+    "expected_output": "Le matériel informatique acquis relève du 2355, ses amortissements du 28355 et la location de matériel informatique du 61315 [citation:13]."
+  },
+  {
+    "case_id": 14,
+    "user_input": "En Mauritanie, des honoraires soumis à la RAS-LIB sont réglés le 8 avril. Si l’assiette est de 80 000 ouguiyas, combien retenir et quand reverser la somme selon RAS.pdf ?",
+    "expected_output": "La retenue de 2,5 % représente 2 000 ouguiyas. Elle se prélève le 8 avril lors du paiement et se reverse au plus tard le 15 mai [citation:14]."
+  },
+  {
+    "case_id": 15,
+    "user_input": "Selon le CGI marocain de 2026, un commerce établi dont le chiffre d’affaires taxable de l’an dernier est de 920 000 DH doit-il déclarer la TVA chaque mois ? Peut-il choisir ce rythme ?",
+    "expected_output": "Il relève du régime trimestriel car son chiffre d’affaires taxable est inférieur à 1 000 000 DH. Il peut opter pour le régime mensuel en faisant la demande avant le 31 janvier [citation:15]."
+  },
+  {
+    "case_id": 16,
+    "user_input": "Une société veut étaler ses frais de constitution sur six exercices en commençant l’année suivante. Que prévoit le CGNC pour ces frais inscrits en non-valeurs ?",
+    "expected_output": "Le plan doit couvrir au maximum cinq exercices, y compris celui où les frais sont constatés. Il prévoit un amortissement annuel linéaire minimal de 20 % dès la fin du premier exercice [citation:16]."
+  },
+  {
+    "case_id": 17,
+    "user_input": "D’après la revue de la LF 2024, qui peut établir la note jointe à la déclaration rectificative après communication des irrégularités par le fisc, et que doit-elle préciser ?",
+    "expected_output": "Un commissaire aux comptes, un expert-comptable ou un comptable agréé peut établir la note. Elle précise les rectifications liées aux irrégularités communiquées par le fisc et celles que le professionnel a éventuellement relevées lui-même [citation:17]."
+  },
+  {
+    "case_id": 18,
+    "user_input": "Selon l’article 21 du PLF marocain 2025, comment le gouvernement pourrait-il ouvrir en cours d’année des crédits supplémentaires pour un besoin impérieux et imprévu d’intérêt national ?",
+    "expected_output": "Il devrait informer au préalable les commissions parlementaires chargées des finances, ouvrir les crédits par décret puis soumettre les décrets à la ratification du Parlement dans la prochaine loi de finances [citation:18]."
+  },
+  {
+    "case_id": 19,
+    "user_input": "Dans le rapport du PLF 2026, la demande étrangère adressée au Maroc hors phosphates et dérivés accélérerait-elle entre 2025 et 2026 ? De combien de points ?",
+    "expected_output": "Sa croissance passerait de 1,8 % en 2025 à 2,3 % en 2026, soit une accélération de 0,5 point de pourcentage [citation:19]."
+  },
+  {
+    "case_id": 20,
+    "user_input": "Selon le plan comptable marocain, quel compte identifie une créance client devenue litigieuse et quel compte porte la provision pour dépréciation correspondante ?",
+    "expected_output": "Le 3424 identifie les clients douteux ou litigieux. Le 3942 porte les provisions pour dépréciation des clients et comptes rattachés [citation:20]."
+  },
+  {
+    "case_id": 21,
+    "user_input": "En Mauritanie, une société a comptabilisé une prestation soumise à la RAS-PNR pendant un exercice clos le 31 décembre. La facture reste impayée. D’après RAS.pdf, peut-elle attendre indéfiniment pour verser la retenue ?",
+    "expected_output": "Non. En l’absence de paiement effectif, elle doit verser la retenue dans les trois mois suivant la clôture de l’exercice où la charge a été comptabilisée, soit au plus tard le 31 mars suivant [citation:21]."
+  },
+  {
+    "case_id": 22,
+    "user_input": "Une société résidente au Maroc, exonérée d’IS, clôture au 31 décembre 2025. Selon le CGI 2026, doit-elle déclarer son résultat fiscal et dans quel délai ?",
+    "expected_output": "Oui. L’article 20 vise aussi les sociétés exonérées. Elle doit déposer sa déclaration dans les trois mois qui suivent la clôture, soit au plus tard le 31 mars 2026 [citation:22]."
+  },
+  {
+    "case_id": 23,
+    "user_input": "À l’inventaire, une dette en devises augmente de 8 000 DH et une créance en devises augmente de 3 000 DH. Hors couverture et exception, peut-on présenter un écart net de 5 000 DH selon le CGNC ?",
+    "expected_output": "Non. La hausse de la dette entraîne une perte latente de 8 000 DH en écart de conversion à l’actif. La hausse de la créance entraîne un gain latent de 3 000 DH en écart de conversion au passif. Les deux écarts restent distincts [citation:23]."
+  },
+  {
+    "case_id": 24,
+    "user_input": "La revue de la LF 2024 évoque une baisse proche de 60 %. S’agit-il du total des dépenses fiscales marocaines entre 2022 et 2023 ?",
+    "expected_output": "Non. La baisse proche de 60 % concerne les dépenses fiscales liées à l’IS. Le total passe de 37 957 à 35 434 millions de dirhams, soit une baisse globale de 6,6 % selon la revue [citation:24]."
+  },
+  {
+    "case_id": 25,
+    "user_input": "Dans le tableau D du projet de loi de finances pour 2025, les 45 105 634 000 DH couvrent-ils tout le service de la dette publique marocaine ?",
+    "expected_output": "Non. Ce montant couvre les intérêts et commissions. Il faut ajouter 62 149 000 000 DH d’amortissements de la dette à moyen et long termes, pour un total de 107 254 634 000 DH [citation:25]."
+  },
+  {
+    "case_id": 26,
+    "user_input": "Dans le rapport du PLF marocain 2026, quelle part des recettes prévues de TIC, en milliards de dirhams, reste après déduction des produits énergétiques et des tabacs manufacturés ?",
+    "expected_output": "Sur 45,4 milliards de dirhams prévus, 23,1 proviendraient des produits énergétiques et 17,7 des tabacs manufacturés. Il resterait donc 4,6 milliards de dirhams [citation:26]."
+  },
+  {
+    "case_id": 27,
+    "user_input": "Une balance marocaine présente deux comptes bancaires, l’un débiteur et l’autre créditeur. Quels numéros à quatre chiffres permettent de les distinguer dans le plan comptable ?",
+    "expected_output": "Le solde bancaire débiteur relève du compte 5141 et le solde bancaire créditeur du compte 5541 [citation:27]."
+  },
+  {
+    "case_id": 28,
+    "user_input": "En Mauritanie, un fournisseur de l’État facture une prestation soumise à la RAS-TRES pour 100 000 ouguiyas hors TVA, plus 5 000 ouguiyas de débours distincts. Quelle somme retenir selon RAS.pdf ?",
+    "expected_output": "La base exclut la TVA et les débours. La retenue de 3 % sur 100 000 ouguiyas s’élève donc à 3 000 ouguiyas [citation:28]."
+  },
+  {
+    "case_id": 29,
+    "user_input": "Selon le CGI marocain de 2026, une société justifie de 90 000 DH d’IS payé à l’étranger sur des bénéfices éligibles couverts par une convention de non-double imposition. La fraction de l’IS marocain correspondante est de 65 000 DH. Quel montant peut-elle imputer ?",
+    "expected_output": "L’imputation est plafonnée à la fraction de l’IS marocain correspondant aux bénéfices étrangers. Elle peut donc imputer 65 000 DH sur les 90 000 DH payés [citation:29]."
+  },
+  {
+    "case_id": 30,
+    "user_input": "Un risque est né en décembre de l’exercice N, mais l’entreprise ne l’apprend qu’en février N+1, avant d’établir ses états de synthèse. À quel exercice rattacher la charge selon le CGNC ?",
+    "expected_output": "La charge revient à l’exercice N. Le risque est né pendant cet exercice et l’entreprise en a eu connaissance avant l’établissement des états de synthèse [citation:30]."
+  },
+  {
+    "case_id": 31,
+    "user_input": "Dans la revue de la loi de finances marocaine de 2024, l’exonération de TVA sur le beurre dérivé du lait d’origine animale concerne-t-elle uniquement les importations ?",
+    "expected_output": "Non. La mesure couvre les importations et les opérations à l’intérieur du pays. La revue précise que l’exonération à l’intérieur est sans droit à déduction [citation:31]."
+  },
+  {
+    "case_id": 32,
+    "user_input": "Selon le PLF marocain 2025, tout salarié d’un club de football bénéficierait-il de l’exonération des droits de timbre sur les titres de séjour prévue à l’article 250-I-10° ?",
+    "expected_output": "Non. Le texte proposé vise les titres de séjour délivrés aux représentants de la FIFA et aux employés de ses représentations au Maroc. Travailler pour un club ne suffit pas [citation:32]."
+  },
+  {
+    "case_id": 33,
+    "user_input": "Selon le rapport économique et financier du PLF 2026, quel taux d’inflation le Maroc a-t-il enregistré à fin août 2025 et comment se compare-t-il à celui de la même période de 2024 ?",
+    "expected_output": "Le rapport indique une inflation de 1,1 % à fin août 2025, soit le même taux qu’à la même période de 2024 [citation:33]."
+  },
+  {
+    "case_id": 34,
+    "user_input": "Dans le plan comptable marocain, comment distinguer un acompte versé pour une commande d’exploitation, un acompte versé pour une immobilisation corporelle et un acompte reçu d’un client sur une commande en cours ?",
+    "expected_output": "L’acompte versé sur une commande d’exploitation relève du 3411, celui versé pour une immobilisation corporelle du 2397 et l’acompte reçu du client du 4421 [citation:34]."
+  },
+  {
+    "case_id": 35,
+    "user_input": "Selon le chapitre mauritanien RAS-LIB de RAS.pdf, un professionnel perd-il l’excédent des retenues sur son impôt définitif s’il ne peut pas l’utiliser dès l’exercice suivant ?",
+    "expected_output": "Non. Il peut imputer cet excédent sur les résultats des exercices ultérieurs sans limitation de durée [citation:35]."
+  }
+]

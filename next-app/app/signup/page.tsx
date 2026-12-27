@@ -1,5 +1,14 @@
 import { Workspace } from "@/components/accountant/workspace"
 
-export default function Page() {
-  return <Workspace initialMode="signup" />
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ intent?: string | string[] }>
+}) {
+  return (
+    <Workspace
+      initialMode="signup"
+      initialJoin={(await searchParams).intent === "join"}
+    />
+  )
 }

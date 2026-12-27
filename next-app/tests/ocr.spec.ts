@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test"
 import AxeBuilder from "@axe-core/playwright"
 
 async function login(page: Page) {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page
     .getByLabel("Adresse e-mail professionnelle")
     .fill("salma@example.com")

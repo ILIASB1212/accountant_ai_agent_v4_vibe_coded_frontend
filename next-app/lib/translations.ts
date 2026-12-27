@@ -1,3 +1,5 @@
+import { landingEntries } from "@/components/landing/copy"
+
 export type Locale = "fr" | "en" | "ar"
 
 export function parseLocale(value: unknown): Locale {
@@ -779,7 +781,7 @@ const entries = [
 ] satisfies [string, string, string][]
 
 const translations = new Map(
-  entries.map(([fr, en, ar]) => [fr, { fr, en, ar }])
+  [...landingEntries, ...entries].map(([fr, en, ar]) => [fr, { fr, en, ar }])
 )
 
 export function translate(text: string, locale: Locale): string {

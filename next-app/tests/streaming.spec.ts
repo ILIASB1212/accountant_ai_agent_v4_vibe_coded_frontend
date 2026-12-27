@@ -4,7 +4,7 @@ import { readAnswerStream } from "../lib/answer-stream"
 
 const fixture = "http://127.0.0.1:8101"
 async function login(page: Page) {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page
     .getByLabel("Adresse e-mail professionnelle")
     .fill("salma@example.com")

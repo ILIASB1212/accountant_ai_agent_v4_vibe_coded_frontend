@@ -15,7 +15,7 @@ const callsSchema = z.object({
   ),
 })
 async function login(page: Page, email = "salma@example.com") {
-  await page.goto("/")
+  await page.goto("/workspace")
   await page.getByLabel("Adresse e-mail professionnelle").fill(email)
   await page.getByLabel("Mot de passe", { exact: true }).fill("test-password")
   await page.getByRole("button", { name: "Se connecter", exact: true }).click()

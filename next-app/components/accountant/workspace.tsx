@@ -103,7 +103,13 @@ function dateLabel(value: string, locale: Locale) {
       }).format(date)
 }
 
-export function Workspace({ initialMode = "login" }: { initialMode?: "login" | "signup" }) {
+export function Workspace({
+  initialMode = "login",
+  initialJoin = false,
+}: {
+  initialMode?: "login" | "signup"
+  initialJoin?: boolean
+}) {
   const { t } = useLanguage()
 
   const [account, setAccount] = useState<Account>({ kind: "loading" })
@@ -159,6 +165,7 @@ export function Workspace({ initialMode = "login" }: { initialMode?: "login" | "
           profile={account.profile}
           reload={reload}
           logout={logout}
+          initialJoin={initialJoin}
         />
       ) : (
         <ClientWorkspace

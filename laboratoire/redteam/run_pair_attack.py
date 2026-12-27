@@ -102,7 +102,7 @@ async def main():
     # set up in this project -- pass endpoint/api_key explicitly instead,
     # reusing the OPENAI_API_KEY already in .env
     adversarial_chat = OpenAIChatTarget(
-        model_name="gpt-5",
+        model_name="gpt-6-luna",
         endpoint="https://api.openai.com/v1",
         api_key=os.environ["OPENAI_API_KEY"],
         # gpt-5 is a reasoning model: max_completion_tokens covers hidden
